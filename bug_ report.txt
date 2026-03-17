@@ -1,0 +1,7 @@
+Bug ID: BUG02
+Title: Add to cart button not working
+Steps to reproduce:
+Login to website
+Click add to cart
+Expected Result: Product added to cart
+Actual Result: Button not responding.

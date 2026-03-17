@@ -1,0 +1,30 @@
+Test Case 1
+Test Case ID: TC01
+Test Scenario: Login with valid credentials
+Pre-condition: User must be registered in the system
+Test Steps:
+Open login page
+Enter valid username
+Enter valid password
+Click login button
+Test Data:
+Username: testuser
+Password: 12345
+Expected Result:
+User should login successfully.
+Actual Result:
+Login successful.
+Status: Pass
+Test Case ID: TC02
+Test Scenario: Login with invalid password
+Pre-condition: User account exists
+Test Steps:
+Open login page
+Enter valid username
+Enter wrong password
+Click login button
+Expected Result:
+Error message should display.
+Actual Result:
+Error message displayed.
+Status: Pass
